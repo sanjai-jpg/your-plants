@@ -1,0 +1,7 @@
+{
+  "name": "Your Plants",
+  "description": "A comprehensive plant care and marketplace application featuring an AI-powered Plant Doctor, membership-based selling, and a vibrant community for plant enthusiasts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
